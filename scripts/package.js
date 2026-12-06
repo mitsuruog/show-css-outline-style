@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const archiver = require("archiver");
+const { ZipArchive } = require("archiver");
 
 const manifest = require("../manifest");
 const version = manifest.version;
@@ -11,7 +11,7 @@ console.log("output path: " + outputFileName);
 
 // create a file to stream archive data to.
 const output = fs.createWriteStream(outputFileName);
-const archive = archiver("zip", {
+const archive = new ZipArchive({
   zlib: {
     level: 9
   }
