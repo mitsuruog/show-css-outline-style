@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/mitsuruog/show-css-outline-style.svg?branch=master)](https://travis-ci.org/mitsuruog/show-css-outline-style) [![codecov](https://codecov.io/gh/mitsuruog/show-css-outline-style/branch/master/graph/badge.svg)](https://codecov.io/gh/mitsuruog/show-css-outline-style)
+[![CI](https://github.com/mitsuruog/show-css-outline-style/actions/workflows/ci.yml/badge.svg)](https://github.com/mitsuruog/show-css-outline-style/actions/workflows/ci.yml)
 
 # show-css-outline-style
 

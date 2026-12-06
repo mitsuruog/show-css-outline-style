@@ -1,8 +1,5 @@
-const webpack = require("webpack");
-const {
-  CleanWebpackPlugin
-} = require("clean-webpack-plugin");
 const CopyPlugin = require("copy-webpack-plugin");
+const ESLintPlugin = require("eslint-webpack-plugin");
 const path = require("path");
 
 module.exports = {
@@ -14,17 +11,6 @@ module.exports = {
   },
   module: {
     rules: [{
-      enforce: "pre",
-      test: /\.tsx?$/,
-      use: {
-        loader: "eslint-loader",
-        options: {
-          fix: true
-        },
-      },
-      exclude: /node_modules/,
-    },
-    {
       test: /\.tsx?$/,
       use: "ts-loader",
       exclude: /node_modules/,
@@ -41,9 +27,13 @@ module.exports = {
   output: {
     filename: "[name].js",
     path: path.resolve("dist"),
+    clean: true,
   },
   plugins: [
-    new CleanWebpackPlugin(),
+    new ESLintPlugin({
+      extensions: ["ts", "tsx"],
+      fix: true,
+    }),
     new CopyPlugin({
       patterns: [
         "_locales/**/*",

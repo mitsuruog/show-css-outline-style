@@ -6,10 +6,12 @@
   "scripts": {
     "start": "webpack",
     "package": "webpack && node scripts/package.js",
-    "test": "jest  --coverage --env=jsdom --runInBand"
+    "test": "jest  --coverage --env=jsdom --runInBand",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
   },
   "engines": {
-    "node": ">=12.14.1"
+    "node": ">=24.22.1"
   },
   "repository": {
     "type": "git",
@@ -22,26 +24,27 @@
   },
   "homepage": "https://github.com/mitsuruog/show-css-outline-style#readme",
   "devDependencies": {
-    "@testing-library/dom": "7.5.7",
-    "@testing-library/jest-dom": "5.8.0",
-    "@types/chrome": "0.0.113",
-    "@types/jest": "25.2.3",
-    "@typescript-eslint/eslint-plugin": "2.34.0",
-    "@typescript-eslint/parser": "2.34.0",
-    "archiver": "4.0.1",
-    "clean-webpack-plugin": "3.0.0",
-    "copy-webpack-plugin": "6.1.0",
-    "css-loader": "3.5.3",
-    "eslint": "7.0.0",
-    "eslint-loader": "4.0.2",
-    "jest": "26.0.1",
-    "sass": "1.26.5",
-    "sass-loader": "8.0.2",
-    "style-loader": "1.2.1",
-    "ts-jest": "26.0.0",
-    "ts-loader": "7.0.4",
-    "typescript": "3.9.3",
-    "webpack": "4.43.0",
-    "webpack-cli": "3.3.11"
+    "@eslint/js": "9.39.5",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@types/chrome": "0.0.180",
+    "@types/jest": "29.5.14",
+    "archiver": "^8.0.0",
+    "copy-webpack-plugin": "^14.0.0",
+    "css-loader": "7.1.2",
+    "eslint": "9.39.5",
+    "eslint-webpack-plugin": "4.2.0",
+    "globals": "16.4.0",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "sass": "1.89.2",
+    "sass-loader": "16.0.5",
+    "style-loader": "4.0.0",
+    "ts-jest": "^29.4.15",
+    "ts-loader": "9.5.4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "5.1.4"
   }
 }
